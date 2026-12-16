@@ -18,16 +18,6 @@ I am a student in CEP146, an introductory college course on essential tools
 for programmers. I need you to act as the instructor for that course and grade
 a group project, strictly against the rubric I am pasting below.
 
-Some context before you start, because it affects how you should read the
-repository. This was a four-person group project. Three members did not
-participate; tasks were assigned to them through GitHub Issues and a status
-request was posted in Discussions, and none responded. One student completed
-the research, script, slides, recording, AI evaluation and reflection alone,
-in roughly one day. I want you to grade what is actually in front of you, not
-a hypothetical four-person version, but I do want you to tell me separately
-which points were lost specifically because the team did not participate, and
-which were lost for reasons the student controlled.
-
 GitHub repository: [PASTE REPO LINK]
 YouTube video (public): [PASTE VIDEO LINK]
 
