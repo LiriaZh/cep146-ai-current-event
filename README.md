@@ -8,16 +8,12 @@
 
 | Name | Student Number | GitHub | Role |
 |------|----------------|--------|------|
-| FILL IN — your name | FILL IN | @LiriaZh | Research, script, slides, recording, AI evaluation, reflection |
-| FILL IN | FILL IN | @FILL IN | (no contribution recorded — see Issues) |
-| FILL IN | FILL IN | @FILL IN | (no contribution recorded — see Issues) |
-| FILL IN | FILL IN | @FILL IN | (no contribution recorded — see Issues) |
+| Hayson | FILL IN | @LiriaZh | Personal draft only |
 
-> Note on team participation: tasks were assigned to all members through GitHub
-> Issues on December 15, 2026, and a status request was posted to the
-> Discussion board the same day. See the Issues and Discussions tabs for the
-> record of what was assigned and when. The work in this repository was
-> completed by the member listed in row 1.
+> **This repository is a personal working draft, not the group submission.**
+> The LogicForge group project is in the team repository created by the group,
+> on the team topic. The material here was drafted before the team settled its
+> topic and is kept only as personal notes.
 
 ## Topic summary
 
